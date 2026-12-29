@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luveni privacy policy</title>
+<style>
+  :root { --ink: #16202e; --dim: #526073; --line: #dde5ef; --card: #fff; --page: #f3f7fc; --blue: #1f5fd6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #eaf0f8; --dim: #a5b3c5; --line: #2b3646; --card: #18212d; --page: #101721; --blue: #8db6ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font: 600 34px/1.2 Georgia, serif; margin: 0 0 6px; }
+  h2 { font-size: 20px; line-height: 1.3; margin: 36px 0 8px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--blue); }
+  .dim { color: var(--dim); }
+  .short { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px 8px; margin: 24px 0; }
+  .short h2 { margin-top: 0; }
+  .scroll { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 16px; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  @media (max-width: 600px) { /* each row becomes a card: no sideways scrolling */
+    table, tbody, tr, td { display: block; min-width: 0; }
+    tr:first-child { display: none; }
+    tr { padding: 14px 18px; border-bottom: 1px solid var(--line); }
+    tr:last-child { border-bottom: 0; }
+    td { padding: 0 0 6px; border: 0; }
+    td:first-child { font-weight: 600; }
+    td:nth-child(2)::before { content: "Goes to: "; color: var(--dim); }
+    td:nth-child(3)::before { content: "When: "; color: var(--dim); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Luveni privacy policy</h1>
+  <p class="dim">Last updated: 28 December 2026</p>
+  <p>Luveni is an Android app: an AI friend who talks with you, helps you use your phone and makes
+    apps, games and websites. It is made by Strom Labs. Questions: <a href="mailto:stromclone.support@gmail.com">stromclone.support@gmail.com</a>.</p>
+
+  <section class="short">
+    <h2>The short version</h2>
+    <ul>
+      <li>We have no server that receives your chats, voice, files or keys. They stay on your phone, except for what is listed below.</li>
+      <li>Signing in is optional. If you do, we keep your email address and nickname, and nothing from your chats. You can delete the account in the app.</li>
+      <li>To answer you, Luveni sends your messages to an AI company. With a free AI model, that company may keep them and use them to improve its models. <strong>Do not share passwords, bank details or other secrets in a chat.</strong></li>
+      <li>The microphone, camera, contacts, chat notifications and phone control work only after you allow them. You can turn each one off again.</li>
+      <li>The app has no ads and no tracking or analytics.</li>
+    </ul>
+  </section>
+
+  <h2>What leaves your phone, and who gets it</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>What</th><th>Who gets it</th><th>When</th></tr>
+    <tr><td>Your messages, the earlier messages of that chat, photos you add, what Luveni remembers about you, and the project files she reads for the task</td>
+      <td>The AI service you use. At first this is a free model from <a href="https://opencode.ai/docs/zen/">OpenCode</a> and the company that runs that model. If you connect your own AI account and let Luveni use it, it is that company while your account is in use.</td><td>Each time you send a message</td></tr>
+    <tr><td>Your voice while the microphone button is on</td><td>Your phone's own speech service (on many phones, Google)</td><td>When you talk to Luveni</td></tr>
+    <tr><td>The words Luveni says or sings</td><td>Google Gemini or ElevenLabs</td><td>Only if you add your own key for that voice. Without a key, your phone's speech service speaks.</td></tr>
+    <tr><td>A description of a picture to make</td><td><a href="https://pollinations.ai">Pollinations.ai</a></td><td>When Luveni makes a picture for a project</td></tr>
+    <tr><td>The name of a song or video</td><td>YouTube (Google)</td><td>When you ask for a song or a video</td></tr>
+    <tr><td>The message, phone number or place you name</td><td>The app that opens for it, such as WhatsApp, your SMS app, your phone app or Google Maps</td><td>When you ask Luveni to write to someone, call someone or find a place</td></tr>
+    <tr><td>The files of a website, game or app you publish</td><td>Your own GitHub account. The project is public: anyone with the link can see it.</td><td>Only when you ask to put it online</td></tr>
+    <tr><td>The words to search for, which Luveni writes from your question</td><td>One of these search services: Exa, Firecrawl, Parallel, Tavily or TinyFish. If you ask her to open the results on your phone, your phone's search app (usually Google).</td><td>When she looks something up for you, such as news or the weather</td></tr>
+    <tr><td>What a task needs from a plugin or a web page</td><td>The plugin's service or that website</td><td>When you use a connected plugin, or when Luveni reads a page for your task</td></tr>
+    <tr><td>Your email address, your password if you sign in with email, and your nickname. If you continue with Google: your email address and the name and picture link of your Google account.</td>
+      <td>Google Firebase Authentication, which runs our sign-in. We can see your email address and name there, never your password.</td><td>Only if you sign in to a Luveni account</td></tr>
+    <tr><td>Part of an AI answer and your reason</td><td>Us, by email</td><td>Only if you tap Report and then send the email yourself</td></tr>
+  </table>
+  </div>
+  <p style="margin-top:12px">These companies handle what they receive under their own privacy policies, and may be in another country.
+    OpenCode says its models are hosted in the United States and the European Union. Like any internet service, each of them can also see your IP address.</p>
+
+  <h2>Free AI models</h2>
+  <p>Free models come with a condition. The companies behind some of them, including the one Luveni uses at first, may store what you send
+    and use it to improve their models. OpenCode lists the rules for each model on
+    <a href="https://opencode.ai/docs/zen/">its page</a>. You can choose another model or your own AI account in Settings.</p>
+
+  <h2>Permissions, and what each one is for</h2>
+  <ul>
+    <li><strong>Microphone:</strong> to hear you when you tap the microphone. If you turn on "Hey Luveni", the app also listens for its name. That listening happens on your phone, is not recorded, and shows a notification while it is on.</li>
+    <li><strong>Camera:</strong> so Luveni can look at you and smile back. The camera picture is handled on your phone. It is not saved or sent.</li>
+    <li><strong>Contacts:</strong> to find the person you ask Luveni to call or message. In the version from Google Play, Luveni cannot read your contact list: you pick the person once, and she remembers that name and number on your phone. Phone numbers from your contacts are not sent to the AI. The names that match your request are, so she can ask which one you mean.</li>
+    <li><strong>Phone calls:</strong> to call someone when you ask. If you ask Luveni to help with incoming calls, she reads the caller's name from the call's notification, says it with your phone's own voice, and answers or declines when you tell her. She cannot hear or record calls, and the caller's name is not sent to the AI.</li>
+    <li><strong>Notifications:</strong> to tell you when a long task is finished.</li>
+    <li><strong>Install apps</strong> (only in the app from our website): to install an app Luveni made for you. Android asks you to confirm. Android may let Luveni update an app she installed without asking again. The Google Play version saves the app in your Downloads folder, and you install it yourself.</li>
+    <li><strong>Show over other apps:</strong> to open Luveni when you say "Hey Luveni", and to show a small banner while she tests an app she made.</li>
+  </ul>
+
+  <h2>Reading chat notifications</h2>
+  <p>If you turn on notification access, Luveni can tell you who wrote and answer for you. She keeps new chat notifications
+    in the phone's memory for up to six hours and does not save them to a file. When you ask her to read or answer messages, their text
+    goes to the AI service and becomes part of that Luveni chat. Turn this off in Android's notification access settings.</p>
+
+  <h2>Luveni as your phone's assistant app</h2>
+  <p>If you choose Luveni as the assistant app in Android's settings, holding the power or Home button (or the gesture your phone uses) opens her
+    and she listens. She does not read the screen you were on.</p>
+
+  <h2>Using other apps for you (accessibility service)</h2>
+  <p>This part is only in the Luveni app from our website, not in the Google Play version.
+    There, Luveni can use other apps for you, for example to search in a shopping app. This uses Android's accessibility service, and it is off
+    until you turn on "Luveni: use apps for you" in Android's settings.</p>
+  <ul>
+    <li>She reads the screen, and taps, types and scrolls, for a task you gave her.</li>
+    <li>The text on that screen, and sometimes a picture of it, goes to the AI service so it can choose the next step.</li>
+    <li>She does not type in password fields. Apps that block screenshots, such as many bank apps, also block hers.</li>
+    <li>The latest screen picture stays in the app's own storage until a new one replaces it.</li>
+    <li>We do not use this service for ads, tracking or anything else.</li>
+  </ul>
+
+  <h2>What stays on your phone</h2>
+  <ul>
+    <li>Your chats, projects and settings.</li>
+    <li>What Luveni remembers about you, such as your name, likes and important dates. She is told never to save passwords, codes, card numbers or addresses. See it, delete it or turn it off in Settings, Luveni's memory.</li>
+    <li>The language you choose to talk in. To offer the right languages, the app looks at your phone's languages and at the country of your SIM card or time zone. It does not use your location.</li>
+    <li>Keys for your own AI accounts, in the app's private storage. Each key is sent only to the service it belongs to. Your GitHub sign-in is also encrypted.</li>
+    <li>Technical logs. They can contain short pieces of what was said. We see them only if you share them with us.</li>
+  </ul>
+  <p>The app does not add this data to Android's cloud backup.</p>
+
+  <h2>How to delete your data</h2>
+  <ul>
+    <li><strong>Chats:</strong> Settings, More settings, Delete all chats.</li>
+    <li><strong>Memory:</strong> Settings, Luveni's memory, Forget everything.</li>
+    <li id="delete-account"><strong>Your Luveni account:</strong> Settings, Your account, Delete account. Your email address and nickname are deleted right away.
+      Without the app, write to <a href="mailto:stromclone.support@gmail.com">stromclone.support@gmail.com</a> from the email address of the account and we will delete it within 30 days.</li>
+    <li><strong>Everything in the app:</strong> uninstall Luveni. This does not delete a Luveni account, so delete that first. Files you saved in your own folders, such as Download, and apps she installed stay until you delete them.</li>
+    <li><strong>Published projects:</strong> delete the <code>luveni-sites</code> repository in your GitHub account. You can remove Luveni's access in GitHub under Settings, Applications.</li>
+    <li><strong>What an AI company already received:</strong> ask that company. We have no copy and cannot delete it for you.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <p>Depending on where you live, you may have the right to see, correct or delete your personal data, or to complain to a data protection
+    authority. We hold only your Luveni account, if you made one, and what you email to us. Write to <a href="mailto:stromclone.support@gmail.com">stromclone.support@gmail.com</a> and we will answer or delete it.</p>
+
+  <h2>We do not sell your data</h2>
+  <p>We do not sell your personal data or share it for advertising.</p>
+
+  <h2>Age</h2>
+  <p>Luveni is made for people aged 18 or over. It is not meant for children.</p>
+
+  <h2>Changes</h2>
+  <p>If the app starts to handle data differently, for example if we add ads, we will update this page and its date first.</p>
+</main>
+</body>
+</html>
